@@ -10,4 +10,4 @@ Space environment models for aerospace applications.
 ## Installation
 
 ```bash
-pip install pyspaceenv
+pip install git+https://github.com/HvKOkla/PySpaceEnv.git
