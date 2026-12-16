@@ -1,6 +1,8 @@
 
 import numpy as np
+
 from .constants import G0, R_AIR
+
 _LAYERS = [
     (0.0,     288.15, -0.0065, 101325.0),
     (11000.0, 216.65,  0.0,     22632.06),

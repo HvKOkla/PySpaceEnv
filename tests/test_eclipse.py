@@ -1,7 +1,7 @@
 import numpy as np
 
-from pyspaceenv.eclipse import is_in_shadow, eclipse_fraction
 from pyspaceenv.constants import R_EARTH
+from pyspaceenv.eclipse import eclipse_fraction, is_in_shadow
 
 
 def test_sunlit_side():

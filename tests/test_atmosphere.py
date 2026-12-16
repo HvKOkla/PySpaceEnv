@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from pyspaceenv.atmosphere import temperature, pressure, density
+from pyspaceenv.atmosphere import density, pressure, temperature
 
 
 def test_sea_level():

@@ -1,9 +1,14 @@
 
-from .atmosphere import temperature, pressure, density
-from .constants import G0, R_AIR, R_EARTH, MU_EARTH
+from .atmosphere import density, pressure, temperature
+from .constants import G0, MU_EARTH, R_AIR, R_EARTH
 
 __version__ = "0.1.0"
 __all__ = [
-    "temperature", "pressure", "density",
-    "G0", "R_AIR", "R_EARTH", "MU_EARTH",
+    "G0",
+    "MU_EARTH",
+    "R_AIR",
+    "R_EARTH",
+    "density",
+    "pressure",
+    "temperature",
 ]
