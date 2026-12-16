@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use PySpaceEnv in your research, please cite it as below."
+type: software
+title: "PySpaceEnv"
+abstract: "Space environment models for aerospace applications (US Standard Atmosphere 1976, eclipse geometry, radiation)."
+version: 0.1.0
+date-released: 2026-12-16
+authors:
+  - name: "HvKOkla"
+repository-code: "https://github.com/HvKOkla/PySpaceEnv"
+license: MIT
+keywords:
+  - aerospace
+  - space environment
+  - astrodynamics
+  - atmosphere
+  - python
